@@ -1,0 +1,14 @@
+venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+
+data/debug_cache/
+data/smoke_test/
+
+test_cache_phase2/
+test_cache_phase2_partial/
+test_cache_phase2_resolver/
+
+m1/
+ticks/
